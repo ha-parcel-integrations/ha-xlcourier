@@ -52,6 +52,7 @@ A custom Home Assistant integration that tracks your [XLCourier](https://www.xlc
   digits, or `ZX` followed by 8 digits) from the shipping confirmation — no
   account needed
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Marketplace (recommended)
@@ -67,6 +68,7 @@ Restart Home Assistant if it asks you to.
 ### Manual
 
 Copy `custom_components/xlcourier` into your `config/custom_components/` folder and restart Home Assistant.
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
