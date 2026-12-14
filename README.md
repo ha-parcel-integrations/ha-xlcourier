@@ -3,7 +3,7 @@
 <!-- ha-marketplace:exclude-start -->
 [![Release](https://img.shields.io/github/v/release/ha-parcel-integrations/ha-xlcourier.svg)](https://github.com/ha-parcel-integrations/ha-xlcourier/releases)
 [![Downloads](https://img.shields.io/github/downloads/ha-parcel-integrations/ha-xlcourier/total.svg)](https://github.com/ha-parcel-integrations/ha-xlcourier/releases)
-[![Marketplace](https://img.shields.io/badge/Marketplace-Custom-41BDF5.svg)](https://hacs.xyz)
+[![Marketplace](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://hacs.xyz)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 <!-- ha-marketplace:exclude-end -->
 
@@ -59,13 +59,13 @@ A custom Home Assistant integration that tracks your [XLCourier](https://www.xlc
 
 ### Marketplace (recommended)
 
-Click the button below to open this repository in the Marketplace, then install **XLCourier**:
+1. Open the Marketplace and search for **XLCourier**.
+2. Install it.
+3. Restart Home Assistant if it asks you to.
+
+Or click the button below to open it directly in the Marketplace:
 
 [![Open your Home Assistant instance and open a repository inside the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=ha-parcel-integrations&repository=ha-xlcourier&category=integration)
-
-Or add it by hand: in the Marketplace, choose the three-dot menu → **Custom repositories**, add `https://github.com/ha-parcel-integrations/ha-xlcourier` as an **Integration** and install **XLCourier**.
-
-Restart Home Assistant if it asks you to.
 
 ### Manual
 
