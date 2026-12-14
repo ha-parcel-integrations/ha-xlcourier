@@ -13,7 +13,7 @@
 
 A custom Home Assistant integration that tracks your [XLCourier](https://www.xlcourier.com) parcels in the **United Kingdom** — the carrier for extra-large and heavy items such as furniture, appliances and e-bikes. No account is needed — you enter the tracking code yourself, just like on the XLCourier website.
 
-> **Pre-release.** Tracking has been confirmed on a real delivered parcel. Several scan types XLCourier publishes (pickups, returns, destruction) have not been seen yet, so treat it as experimental. Unfamiliar answers are logged as warnings with a link to report them.
+> **Not everything is confirmed yet.** Tracking has been confirmed on a real delivered parcel. Several scan types XLCourier publishes (pickups, returns, destruction) have not been seen yet, so treat it as experimental. Unfamiliar answers are logged as warnings with a link to report them.
 
 ## Contents
 
